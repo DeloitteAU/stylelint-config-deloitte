@@ -31,7 +31,7 @@
   "author": "Deloitte Digital Australia (http://deloittedigital.com.au)",
   "license": "BSD-3-Clause",
   "dependencies": {
-    "stylelint": "^7.13.0"
+    "stylelint": "^9.8.0"
   },
   "publishConfig": {
     "access": "public"
